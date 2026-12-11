@@ -32,3 +32,7 @@
 本ツールは静的な無償の実験・分析用デモです。OSSライセンスの付与は未設定です。
 
 制作：unravel
+
+## 制作・お問い合わせ
+
+株式会社unravelが制作した無料ツールです。広告運用・CPA分析についてご相談がある場合は、[お問い合わせはこちら](https://unravelling-the-world.co.jp/media/contact/?utm_source=github&utm_medium=tool&utm_campaign=cpa_decomposition)。
