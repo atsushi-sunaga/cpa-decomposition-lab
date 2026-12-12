@@ -6,12 +6,16 @@
 
 [ブラウザで試す](https://atsushi-sunaga.github.io/cpa-decomposition-lab/)
 
+![ブラウザ版・架空サンプルの実行結果](ogp-ashiato-ebf771f6277b.png)
+
+ブラウザ版はASHIATO参考の共通UI・青グラデーションヘッダー・同梱Webフォントによる表示に更新しています。計算処理・入力条件・架空サンプルの結果は従来どおりです。同梱フォントの利用条件は[SIL Open Font License 1.1](assets/fonts/OFL.txt)を参照してください。ツール本体の利用条件を変更するものではありません。
+
 ## 使い方
 
 - 「サンプルを試す」で架空データの分析を確認できます。
 - 実データを使う場合は sample.csv と同じ形式のUTF-8 CSVを読み込み、比較条件・明細の網羅を確認してください。
 - CSVは period（前期/今期 または before/after）、campaign（期間内で一意）、cost（円）、conversions（CV件数）の4列。上限2MB、10,000明細行。両期間の全体費用と全体CVが正の場合に分析できます。
-- HTMLを取得してローカルで使用することもできます。外部AI API、アカウント登録、データのサーバー送信は不要です。GitHub Pagesのアクセスログは別です。
+- 新版をローカルで使う場合は、リポジトリ一式を取得・展開し、assets/fonts を同じ相対位置に保持して index.html を開いてください。外部AI API、アカウント登録、データのサーバー送信は不要です。GitHub Pagesのアクセスログは別です。
 
 ## 架空データの分析例
 

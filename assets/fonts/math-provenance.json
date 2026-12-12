@@ -1,0 +1,11 @@
+{
+  "source_css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&text=%CE%A3%CE%94&display=swap",
+  "sha256": "35c5e12973657dcee8464c0d273f3b46e7e19de745349de765fde328e469d5f1",
+  "font_family": "Noto Sans JP",
+  "unicode_range": "U+0394,U+03A3",
+  "unsupported_original_glyphs": [
+    "U+2080",
+    "U+2081"
+  ],
+  "note": "Original Noto Sans JP cmap lacks the two Unicode subscripts; preserve formula text, test only those glyphs as explicit fallback. All Japanese text remains Noto Sans JP."
+}
